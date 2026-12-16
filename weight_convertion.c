@@ -12,7 +12,16 @@ int main (){
         printf("enter your weight in kg:");
         scanf(" %f",&kilograms);
         pounds=kilograms*2.205;
-        printf("your weight in pound is: %f",pounds);
+        printf("your weight in pound is: %.2f",pounds);
+    }
+    if(choice==2){
+        printf("enter your weight in pounds:");
+        scanf( "%f",pounds);
+        kilograms=pounds/2.5;
+        printf("Your weight is kilograms is: %.2f",kilograms);
+    }
+    else{
+        printf("Enter a valid choise!!");
     }
     return 0;
 }
